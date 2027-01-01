@@ -41,6 +41,7 @@ jobs:
         run: |
           unzip -q ArcaneLanguage-0.1.0-Windows-Buildpaket.zip
           cp -a ArcaneLanguage/. .
+          cp -a patch/. .
 
       - name: Build mod
         run: gradle --no-daemon clean build
