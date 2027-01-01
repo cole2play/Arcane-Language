@@ -1,6 +1,13 @@
 {
   "item.arcanelanguage.grimoire": "Arkanes Zauberbuch",
-  "key.arcanelanguage.open_grimoire": "Zauberbuch öffnen",
-  "key.arcanelanguage.cast_spell": "Zauber wirken (Prototyp)",
+  "item.arcanelanguage.fire_rune": "Feuerrune",
+  "item.arcanelanguage.water_rune": "Wasserrune",
+  "item.arcanelanguage.light_rune": "Lichtrune",
+  "item.arcanelanguage.space_rune": "Raumrune",
+  "item.arcanelanguage.healing_rune": "Heilrune",
+  "key.arcanelanguage.book": "Zauberbuch öffnen",
+  "key.arcanelanguage.editor": "Runenwerkstatt öffnen",
+  "key.arcanelanguage.next": "Zauber wechseln",
+  "key.arcanelanguage.cast": "Aktiven Zauber wirken",
   "category.arcanelanguage": "Arcane Language"
 }
