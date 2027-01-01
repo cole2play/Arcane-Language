@@ -1,0 +1,43 @@
+name: Build Arcane Language
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Install Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Unpack mod project
+        run: |
+          unzip -q ArcaneLanguage-0.1.0-Windows-Buildpaket.zip
+          cp -a ArcaneLanguage/. .
+
+      - name: Build mod
+        run: gradle --no-daemon clean build
+
+      - name: Upload mod JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: ArcaneLanguage-0.1.0
+          path: build/libs/*.jar
+          if-no-files-found: error
+          retention-days: 30
