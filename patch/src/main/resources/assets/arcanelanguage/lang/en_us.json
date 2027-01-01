@@ -1,6 +1,19 @@
 {
+  "itemGroup.arcanelanguage.arcane_language": "Arcane Language – Rune Magic",
   "item.arcanelanguage.grimoire": "Arcane Grimoire",
-  "key.arcanelanguage.open_grimoire": "Open Grimoire",
-  "key.arcanelanguage.cast_spell": "Cast Spell (prototype)",
+  "item.arcanelanguage.projectile_rune": "Projectile Rune",
+  "item.arcanelanguage.fire_rune": "Fire Rune",
+  "item.arcanelanguage.water_rune": "Water Rune",
+  "item.arcanelanguage.earth_rune": "Earth Rune",
+  "item.arcanelanguage.air_rune": "Air Rune",
+  "item.arcanelanguage.light_rune": "Light Rune",
+  "item.arcanelanguage.shadow_rune": "Shadow Rune",
+  "item.arcanelanguage.healing_rune": "Healing Rune",
+  "item.arcanelanguage.shield_rune": "Shield Rune",
+  "item.arcanelanguage.space_rune": "Space Rune",
+  "item.arcanelanguage.time_rune": "Time Rune",
+  "item.arcanelanguage.summon_rune": "Summoning Rune",
+  "key.arcanelanguage.grimoire": "Open grimoire",
+  "key.arcanelanguage.editor": "Open rune catalogue",
   "category.arcanelanguage": "Arcane Language"
 }
