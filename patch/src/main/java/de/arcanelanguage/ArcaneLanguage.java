@@ -8,6 +8,8 @@ import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
+import net.minecraft.registry.RegistryKey;
+import net.minecraft.registry.RegistryKeys;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
@@ -44,6 +46,7 @@ public class ArcaneLanguage implements ModInitializer {
         TIME_RUNE = register("time_rune");
         SUMMON_RUNE = register("summon_rune");
 
+        RegistryKey<ItemGroup> groupKey = RegistryKey.of(RegistryKeys.ITEM_GROUP, Identifier.of(MOD_ID, "arcane_language"));
         ARCANE_GROUP = Registry.register(Registries.ITEM_GROUP,
                 Identifier.of(MOD_ID, "arcane_language"),
                 FabricItemGroup.builder()
@@ -51,7 +54,7 @@ public class ArcaneLanguage implements ModInitializer {
                         .displayName(Text.translatable("itemGroup.arcanelanguage.arcane_language"))
                         .build());
 
-        ItemGroupEvents.modifyEntriesEvent(ARCANE_GROUP).register(entries -> {
+        ItemGroupEvents.modifyEntriesEvent(groupKey).register(entries -> {
             entries.add(GRIMOIRE);
             entries.add(PROJECTILE_RUNE);
             entries.add(FIRE_RUNE);
