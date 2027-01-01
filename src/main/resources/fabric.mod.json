@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "arcanelanguage",
+  "version": "${version}",
+  "name": "Arcane Language",
+  "description": "A rune-based spellcrafting prototype with a grimoire, mana and visual spell effects.",
+  "authors": ["Arcane Language Project"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["de.arcanelanguage.ArcaneLanguage"], "client": ["de.arcanelanguage.client.ArcaneLanguageClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
