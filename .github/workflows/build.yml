@@ -12,10 +12,19 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Download repository archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fL \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/cole2play/Arcane-Language/zipball/main \
+            -o repository.zip
+          unzip -q repository.zip
+          repo_dir=$(find . -maxdepth 1 -type d -name 'cole2play-Arcane-Language-*' | head -n 1)
+          test -n "$repo_dir"
+          cp -a "$repo_dir"/. .
 
       - name: Set up Java 21
         uses: actions/setup-java@v4
